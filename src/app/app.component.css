@@ -1,0 +1,56 @@
+.main-heading {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card Style */
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Section Specific */
+.display-section {
+  background-color: #e3f2fd;
+}
+
+.dropdown-section {
+  background-color: #e8f5e9;
+}
+
+/* Info Box */
+.info-box {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.info-box p{
+  font-size: 40px;
+}
+
+/* Dropdown Styling */
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Label */
+label {
+  font-weight: bold;
+}
